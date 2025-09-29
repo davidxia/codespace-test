@@ -1,0 +1,14 @@
+{
+  "name": "codespace-with-dind",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "25",
+      "moby": true
+    }
+  },
+  "overrideCommand": false,
+  "runArgs": ["--privileged"],
+  "mounts": [
+    "source=dind-var-lib-docker-${devcontainerId},target=/var/lib/docker,type=volume"
+  ]
+}
